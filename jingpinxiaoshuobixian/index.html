@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品小说笔仙阁_笔仙阁精品小说在线阅读_笔仙阁书单推荐</title>
+<meta name="description" content="精品小说笔仙阁是专注精品小说的在线阅读与书单推荐平台，提供都市、悬疑、仙侠、言情等分类精选、连载更新与读者书评，发现值得读的精品小说。">
+<meta name="keywords" content="精品小说笔仙阁,笔仙阁精品小说,笔仙阁书单,精品小说在线阅读">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="精品小说笔仙阁_笔仙阁精品小说在线阅读_笔仙阁书单推荐">
+<meta property="og:description" content="精品小说笔仙阁：精选书单、连载更新与读者书评，帮你找到值得读的精品小说。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-dark:#1f3f43;
+  --brand-2:#c9765a;
+  --brand-soft:#e8f1ef;
+  --ink:#16262b;
+  --ink-2:#3d5157;
+  --muted:#6b7d82;
+  --line:#d7e3e1;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,63,67,.09);
+  --shadow-hover:0 14px 38px rgba(31,63,67,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(245,249,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;flex:none}
+.nav{margin-left:auto;display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{padding:.45rem .75rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.95rem;transition:.22s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:.4rem .7rem;font-size:.95rem;color:var(--brand-dark);font-weight:700}
+.header-search{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .8rem}
+.header-search input{border:0;background:transparent;width:11rem;font-size:.9rem;color:var(--ink);padding:.2rem 0}
+.header-search input:focus{outline:none}
+.header-search button{border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.32rem .85rem;font-size:.85rem;font-weight:700;transition:.2s}
+.header-search button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#24494e 0%,#2f5d62 45%,#3f7478 100%);color:#eef7f5;padding:4.2rem 0 4.6rem}
+.hero::after{content:"";position:absolute;inset:0;background:
+  radial-gradient(circle at 82% 18%,rgba(201,118,90,.35),transparent 46%),
+  radial-gradient(circle at 12% 82%,rgba(255,255,255,.10),transparent 42%);
+  pointer-events:none}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,3.6vw,2.9rem);line-height:1.28;margin:.4rem 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd7c6}
+.hero p{margin:0 0 1.4rem;color:#d6e9e6;max-width:44rem;font-size:1.02rem}
+.eyebrow{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#eaf6f4;padding:.28rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;transition:.22s;font-size:.96rem}
+.btn-primary{background:var(--brand-2);color:#fff}
+.btn-primary:hover{background:#b86449;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eef7f5}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#c6dedb}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-card li{display:flex;gap:.7rem;align-items:center;font-size:.9rem;color:#dceceb}
+.hero-card li .dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-2);flex:none}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.9rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.35rem 0 .6rem;line-height:1.35}
+.section-head p{margin:0;color:var(--muted)}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink-2);padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{margin-left:auto;font-size:.85rem;color:var(--muted)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-books{grid-template-columns:repeat(auto-fill,minmax(17rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.card-media{position:relative;aspect-ratio:16/10;background:var(--brand-soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{position:absolute;top:.7rem;left:.7rem;background:rgba(22,38,43,.78);color:#fff;font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.08rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.card-foot .meta{font-size:.8rem;color:var(--muted);margin-right:auto}
+.icon-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.32rem .7rem;font-size:.8rem;font-weight:700;display:inline-flex;gap:.3rem;align-items:center;transition:.2s}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fdeee8;border-color:var(--brand-2);color:#b8502f}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split section */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:.3rem 0 .8rem;line-height:1.4}
+.split p{color:var(--ink-2);margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{content:"✓";color:#fff;background:var(--brand);width:1.25rem;height:1.25rem;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;flex:none;margin-top:.28rem}
+
+/* timeline / list */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.1rem}
+.panel{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.panel h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.panel p{margin:0;font-size:.9rem;color:var(--muted)}
+.panel .date{font-size:.78rem;color:var(--brand-2);font-weight:800;letter-spacing:.5px}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:.2s}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{padding:.85rem 0;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-2);font-weight:800;font-size:1.25rem;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq .answer{padding:0 0 .95rem;color:var(--ink-2);font-size:.94rem;border-top:1px dashed var(--line);margin-top:.1rem;padding-top:.8rem}
+
+/* comment */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);max-width:56rem}
+.comment-box h3{margin:0 0 .7rem;font-size:1.1rem}
+.comment-box textarea{width:100%;min-height:6rem;border:1px solid var(--line);border-radius:12px;padding:.8rem;font-family:inherit;font-size:.92rem;resize:vertical;color:var(--ink);background:#fbfdfd}
+.comment-box textarea:focus{outline:none;border-color:var(--brand)}
+.comment-actions{display:flex;gap:.6rem;align-items:center;margin-top:.7rem;flex-wrap:wrap}
+.comment-actions .hint{font-size:.82rem;color:var(--muted)}
+.comment-list{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{background:#fbfdfd;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.comment-list li strong{color:var(--brand-dark);margin-right:.5rem}
+.comment-list li time{font-size:.78rem;color:var(--muted);margin-left:.5rem}
+
+/* footer */
+.site-footer{background:var(--brand-dark);color:#cfe2df;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;color:#b3cdca;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#cfe2df}
+.site-footer a:hover{color:var(--brand-2)}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;color:#9fbab7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);background:#16262b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{position:fixed;inset:0;background:rgba(16,30,34,.62);display:none;place-items:center;z-index:100;padding:1.2rem}
+.modal-backdrop.show{display:grid}
+.modal{background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);position:relative}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.modal .close{position:absolute;top:.7rem;right:.8rem;border:0;background:transparent;font-size:1.3rem;color:var(--muted);line-height:1}
+.modal .author-row{display:flex;gap:.9rem;align-items:center;margin-bottom:.8rem}
+.modal .author-row img{width:4rem;height:4rem;border-radius:50%;object-fit:cover}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.25s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav{display:none;width:100%;flex-direction:column;gap:.25rem;padding:.6rem 0 .2rem;border-top:1px solid var(--line)}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .nav-toggle{display:inline-flex}
+  .header-search{order:5;width:100%;margin-left:0}
+  .header-search input{width:100%}
+  .hero{padding:2.8rem 0 3.2rem}
+  .hero-stats{gap:1.2rem}
+  section{padding:2.4rem 0}
+  .filter-note{margin-left:0}
+  .footer-grid{grid-template-columns:1fr}
+  .card-foot{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精品小说笔仙阁",
+  "alternateName":"笔仙阁精品小说",
+  "url":"https://www.bixiange.example/",
+  "description":"精品小说笔仙阁是专注精品小说的在线阅读与书单推荐平台，提供都市、悬疑、仙侠、言情等分类精选、连载更新与读者书评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.bixiange.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"精品小说笔仙阁",
+  "url":"https://www.bixiange.example/",
+  "logo":"https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=200&q=80",
+  "sameAs":["https://www.bixiange.example/about"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="精品小说笔仙阁 首页">
+      <span class="mark" aria-hidden="true">笔</span>
+      <span>精品小说笔仙阁</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <form class="header-search" id="searchForm" role="search" aria-label="在精品小说笔仙阁站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索书名、作者或题材" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#books">精品书单</a>
+      <a href="#editor">精选标准</a>
+      <a href="#news">更新动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">关于与联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">精品小说 · 在线阅读 · 书单推荐</span>
+        <h1 id="heroTitle">精品小说笔仙阁：把<em>值得读的精品小说</em>，一杯茶的时间交到你手上</h1>
+        <p>精品小说笔仙阁是一个靠编辑眼光和读者口碑共同运转的小说书单平台。我们按题材、文笔、节奏与完成度四条线索筛书，舍弃噱头与套路，只保留能让人读完后仍记得人物与情节的作品。无论你偏爱都市悬疑、仙侠幻想还是现实言情，都能在这里找到清晰的阅读路径。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览精品书单</a>
+          <a class="btn btn-ghost" href="#editor">了解精选标准</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>收录精品小说</span></div>
+          <div><strong>96</strong><span>编辑月度书单</span></div>
+          <div><strong>4.8/5</strong><span>读者平均评分</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周笔仙阁精选提示">
+        <h2>本周编辑小组在看什么</h2>
+        <ul>
+          <li><span class="dot"></span>都市悬疑长篇《雨夜失物招领》进入收尾卷</li>
+          <li><span class="dot"></span>仙侠新作《青砚录》文笔样本更新至第三十章</li>
+          <li><span class="dot"></span>现实题材《巷口的四季》读者评分升至 4.9</li>
+          <li><span class="dot"></span>短篇合集《夜航十一则》开放限时免费阅读</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- BOOKS -->
+  <section id="books" aria-labelledby="booksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Editor's Picks</span>
+        <h2 id="booksTitle">笔仙阁精品小说书单：按题材筛出真正耐读的作品</h2>
+        <p>每一部进入精品小说笔仙阁书单的作品，都经过至少两位编辑试读与一位读者顾问复核。你可以按题材筛选，也可以在上方搜索框输入书名、作者名或关键词，结果会实时过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按题材筛选精品小说">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="仙侠">仙侠</button>
+        <button class="chip" data-filter="言情">言情</button>
+        <button class="chip" data-filter="现实">现实</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">当前显示 8 部精品小说</span>
+      </div>
+
+      <div class="grid grid-books" id="bookGrid">
+        <article class="card" data-cat="都市" data-keywords="雨夜失物招领 悬疑 都市 沈砚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="夜雨中的城市街灯，对应精品小说《雨夜失物招领》的都市悬疑氛围" loading="lazy" width="800" height="500">
+            <span class="tag">都市悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜失物招领</h3>
+            <p>一间只在下雨天开门的失物招领处，牵出十年前的旧案。节奏克制，伏笔回收完整，是笔仙阁今年最受读者讨论的精品小说之一。</p>
+            <div class="card-foot">
+              <span class="meta">沈砚 · 连载中</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">342</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="仙侠" data-keywords="青砚录 仙侠 修炼 顾青砚">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" alt="晨雾中的山林小道，对应仙侠精品小说《青砚录》的隐居修炼场景" loading="lazy" width="800" height="500">
+            <span class="tag">仙侠幻想</span>
+          </div>
+          <div class="card-body">
+            <h3>青砚录</h3>
+            <p>落第书生顾青砚以一支旧砚台入道，故事避开了空洞的等级攀比，把修炼写成一种修行方式。文笔清雅，适合慢读。</p>
+            <div class="card-foot">
+              <span class="meta">闻山 · 连载中</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">287</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="现实" data-keywords="巷口的四季 现实 市井 家庭">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="城市巷口的老树与暖光，对应现实题材精品小说《巷口的四季》" loading="lazy" width="800" height="500">
+            <span class="tag">现实题材</span>
+          </div>
+          <div class="card-body">
+            <h3>巷口的四季</h3>
+            <p>以一家修表铺为轴，写一条老街二十五年的变迁。人物对白扎实，情绪不煽情，笔仙阁读者评分长期维持在高位。</p>
+            <div class="card-foot">
+              <span class="meta">周桐 · 已完结</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">415</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="言情" data-keywords="夜航十一则 言情 短篇 合集">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=800&q=80" alt="夜晚海面与远处灯光，对应言情短篇合集《夜航十一则》" loading="lazy" width="800" height="500">
+            <span class="tag">短篇合集</span>
+          </div>
+          <div class="card-body">
+            <h3>夜航十一则</h3>
+            <p>十一个发生在夜班列车与渡口的故事，每则不超过八千字，却都留有余味。是精品小说笔仙阁推荐给通勤读者的首选。</p>
+            <div class="card-foot">
+              <span class="meta">林知夏 · 已完结</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">263</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-keywords="雾港十二号 悬疑 推理 海港">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="雾气笼罩的海港码头，对应悬疑精品小说《雾港十二号》" loading="lazy" width="800" height="500">
+            <span class="tag">硬核推理</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港十二号</h3>
+            <p>封港三日的十二号仓，一具无名尸与五份互相矛盾的证词。全书以时间线推进，解谜公平，不靠巧合收场。</p>
+            <div class="card-foot">
+              <span class="meta">陆桓 · 已完结</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">388</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市" data-keywords="午后三点半 都市 职场 职场小说">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="午后阳光下的办公空间，对应都市职场精品小说《午后三点半》" loading="lazy" width="800" height="500">
+            <span class="tag">都市职场</span>
+          </div>
+          <div class="card-body">
+            <h3>午后三点半</h3>
+            <p>写一家设计公司在淡季里的自救，也写普通人在会议室与地铁之间找回自己。笔仙阁评价：细节里全是真实的分量。</p>
+            <div class="card-foot">
+              <span class="meta">程澄 · 连载中</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">201</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="仙侠" data-keywords="山海食单 仙侠 美食 志怪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="摆盘精致的菜肴，对应志怪仙侠精品小说《山海食单》" loading="lazy" width="800" height="500">
+            <span class="tag">志怪美食</span>
+          </div>
+          <div class="card-body">
+            <h3>山海食单</h3>
+            <p>一位游方厨子为山海异兽做菜，每道菜解决一个执念。设定轻巧，情感扎实，是精品小说笔仙阁里少见的美食奇幻。</p>
+            <div class="card-foot">
+              <span class="meta">沈砚 · 连载中</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">176</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="言情" data-keywords="白檀记事 言情 旧时光 手艺人">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=80" alt="手工木作与柔和室内光线，对应言情精品小说《白檀记事》" loading="lazy" width="800" height="500">
+            <span class="tag">温暖言情</span>
+          </div>
+          <div class="card-body">
+            <h3>白檀记事</h3>
+            <p>两位手艺人用十年时间把一间旧铺子修好，也把彼此修好。不依赖误会推动感情，笔仙阁书单里的长评推荐作品。</p>
+            <div class="card-foot">
+              <span class="meta">林知夏 · 已完结</span>
+              <button class="icon-btn like-btn" aria-pressed="false">♥ <span class="like-num">309</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有匹配的精品小说，试试更换关键词，如「悬疑」「仙侠」或作者名。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITOR -->
+  <section id="editor" aria-labelledby="editorTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">标准与流程</span>
+        <h2 id="editorTitle">精品小说笔仙阁如何判断一部小说值不值得进书单</h2>
+        <p>“精品”不是一个形容词，而是一套可以复核的判断流程。精品小说笔仙阁的编辑组每月初集中试读，每人提交至少三份读书笔记，再由读者顾问盲评打分。只有四项指标同时过线，作品才会进入正式书单；进入书单之后，若后续质量明显下滑，也会被移出并说明原因。</p>
+        <p>我们更愿意把时间花在阅读体验本身：一段对话是否可信，一个人物是否有变化，一个悬念是否兑现。比起榜单排名，笔仙阁更在意你读完最后一页时的感受。</p>
+        <ul class="checklist">
+          <li><strong>文笔完成度：</strong>句子干净，描写服务于叙事，不靠堆砌意象制造高级感。</li>
+          <li><strong>人物可信度：</strong>主要角色有稳定动机，行为前后一致，成长线可追溯。</li>
+          <li><strong>节奏控制力：</strong>长篇有推进感，短篇有收束感，更新章节不注水。</li>
+          <li><strong>结局兑现率：</strong>伏笔得到回收，读者投入的情绪有明确落点。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="书桌上摊开的书与写满笔记的稿纸，对应精品小说笔仙阁的编辑试读场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">更新动态</span>
+        <h2 id="newsTitle">笔仙阁书单动态与精品小说上新资讯</h2>
+        <p>这里记录精品小说笔仙阁近期的书单调整、章节更新提示与编辑会上的讨论结论，方便老读者快速掌握变化。</p>
+      </div>
+      <div class="panels">
+        <article class="panel">
+          <span class="date">2026.11.28</span>
+          <h3>《雨夜失物招领》进入收尾卷</h3>
+          <p>作者沈砚确认正篇将在十二月中旬完结，笔仙阁将持续跟进终章质量复核，并在完结后统一修正前文两处时间线细节。</p>
+        </article>
+        <article class="panel">
+          <span class="date">2026.11.19</span>
+          <h3>仙侠书单增补《青砚录》</h3>
+          <p>经两位编辑与一位读者顾问试读，该作以清雅文笔与完整修行设定入选精品小说笔仙阁仙侠分榜，试读样本已更新至第三十章。</p>
+        </article>
+        <article class="panel">
+          <span class="date">2026.11.06</span>
+          <h3>短篇合集开放限时免费阅读</h3>
+          <p>《夜航十一则》全册在本月内开放限时免费阅读，便于通勤读者体验短篇节奏。笔仙阁同步整理了一份十一则阅读顺序建议。</p>
+        </article>
+        <article class="panel">
+          <span class="date">2026.10.24</span>
+          <h3>现实题材分榜新增两部长篇</h3>
+          <p>《巷口的四季》与一部新近完结的市井题材长篇并列进入分榜，两部作品均以扎实人物对话与克制情绪见长。</p>
+        </article>
+        <article class="panel">
+          <span class="date">2026.10.09</span>
+          <h3>笔仙阁书评区上线长文功能</h3>
+          <p>读者可在书评区提交千字以上的深度书评，优质长评将被编辑精选并附在对应的精品小说页面下方，供新读者参考。</p>
+        </article>
+        <article class="panel">
+          <span class="date">2026.09.21</span>
+          <h3>新增“完本可放心读”标识</h3>
+          <p>为避免追更压力，笔仙阁已在已完结作品封面添加明确标识，并标注字数区间与推荐阅读时长，方便读者安排阅读计划。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- READER / COMMENT -->
+  <section id="readers" aria-labelledby="readersTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">读者声音</span>
+        <h2 id="readersTitle">笔仙阁读者怎么说：关于精品小说的真实阅读体验</h2>
+        <p>书单由编辑把关，方向由读者决定。以下为笔仙阁读者社区近期的公开留言，欢迎你也留下自己的阅读感受。</p>
+      </div>
+      <div class="comment-box">
+        <h3>写下你的阅读笔记</h3>
+        <label for="commentInput" class="hint">请勿包含个人隐私信息，留言将公开展示。</label>
+        <textarea id="commentInput" placeholder="例如：读完《雾港十二号》，最打动我的是证词之间那处时间差……"></textarea>
+        <div class="comment-actions">
+          <button class="btn btn-primary" id="commentSubmit" type="button">发布留言</button>
+          <button class="icon-btn" id="copyLink" type="button">复制本页链接</button>
+          <button class="icon-btn" id="reportBtn" type="button">举报不当内容</button>
+          <button class="icon-btn" id="authorBtn" type="button">查看主编信息</button>
+          <span class="hint" id="commentHint" aria-live="polite"></span>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>读者“夜灯”</strong>《雨夜失物招领》看到第七章才发现开篇那把伞不是道具，是真的伏笔，笔仙阁这次推荐得准。<time datetime="2026-11-27">2026-11-27</time></li>
+          <li><strong>读者“旧砚”</strong>《青砚录》的修行描写几乎没有口号，写的是耐心，这种精品小说现在不多见。<time datetime="2026-11-22">2026-11-22</time></li>
+          <li><strong>读者“三点半”</strong>在《午后三点半》里认出了自己公司淡季的样子，读得又笑又心酸。<time datetime="2026-11-18">2026-11-18</time></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于精品小说笔仙阁的常见疑问</h2>
+        <p>以下问题来自读者邮件与站内反馈的高频整理，点击任一问题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>精品小说笔仙阁的书单多久更新一次？</summary>
+          <div class="answer">编辑组每月初集中试读并更新一次主书单，遇到质量优异的连载长篇或短篇合集，会在月内临时增补，并在“更新动态”栏目留下记录。</div>
+        </details>
+        <details>
+          <summary>被笔仙阁选入书单以后，小说还会被移出吗？</summary>
+          <div class="answer">会。如果作品后续章节出现明显注水、人物动机崩塌或长期停更，编辑组复核后会将其移出书单，同时公开说明原因，保证书单的可信度。</div>
+        </details>
+        <details>
+          <summary>如何向笔仙阁推荐或投稿一部精品小说？</summary>
+          <div class="answer">你可以通过“关于与联系”栏目中的邮箱提交书名、作者、题材与一万字以上的试读样本。编辑组通常在七个工作日内完成初筛并回复邮件。</div>
+        </details>
+        <details>
+          <summary>笔仙阁的读者评分是怎么算出来的？</summary>
+          <div class="answer">评分由已读读者提交的五星制评分构成，剔除异常批量打分后按阅读完成度加权计算，因此断更作品与弃读比例高的作品评分会相对保守。</div>
+        </details>
+        <details>
+          <summary>站内搜索可以直接找到作者或其他题材吗？</summary>
+          <div class="answer">可以。顶部搜索框支持书名、作者名与题材关键词，输入后书单会即时过滤；同时也可配合上方题材标签进行二次筛选。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">关于与联系</span>
+        <h2 id="contactTitle">精品小说笔仙阁：让编辑的眼光和读者的时间都被认真对待</h2>
+        <p>笔仙阁最早只是一份被朋友传来传去的读书清单，后来加入的人越来越多，慢慢变成了现在这个综合书单与阅读社区。我们不做榜单排名生意，也不靠标题党吸引点击；每一部进入书单的精品小说，都能追溯到一次完整的阅读与讨论。</p>
+        <p>如果你是一家出版社的编辑、一位独立作者，或者一位愿意写长书评的读者，欢迎来信。合作与投稿邮箱：editor@bixiange.example；读者反馈邮箱：reader@bixiange.example。工作日提交的内容通常在一周内得到回复。</p>
+        <div class="hero-actions" style="margin-bottom:0">
+          <a class="btn btn-primary" href="#books">回到书单</a>
+          <button class="btn btn-ghost" id="submitBtn" type="button" style="color:var(--brand-dark);border-color:var(--brand)">我要投稿</button>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=800&q=80" alt="书架间阅读的人群，对应精品小说笔仙阁的阅读社区与编辑讨论场景" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>精品小说笔仙阁</h3>
+        <p>专注精品小说的在线阅读与书单推荐，用编辑眼光与读者口碑筛选值得花时间阅读的作品。</p>
+        <p>站内图书信息与评论均为展示用途，书单内容持续人工复核。</p>
+      </div>
+      <div>
+        <h3>书单导航</h3>
+        <ul>
+          <li><a href="#books">精品书单</a></li>
+          <li><a href="#editor">精选标准</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#readers">读者书评</a></li>
+          <li><a href="#contact">投稿与合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#books">都市与职场</a></li>
+          <li><a href="#books">悬疑与推理</a></li>
+          <li><a href="#books">仙侠与奇幻</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 精品小说笔仙阁 · 精品小说在线阅读与书单推荐平台</span>
+      <span>内容维护：笔仙阁编辑组</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">笔仙阁主编信息</h3>
+    <div class="author-row">
+      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="精品小说笔仙阁主编头像" loading="lazy" width="200" height="200">
+      <div>
+        <strong>苏映</strong>
+        <p style="margin:.2rem 0 0;font-size:.85rem;color:var(--muted)">笔仙阁主编 · 十年书评编辑经验</p>
+      </div>
+    </div>
+    <p>苏映负责精品小说笔仙阁的月度书单终审，判断标准只有三条：人物是否可信、情绪是否有落点、读完是否值得再推荐给别人。她认为“精品”应当来自耐心，而不是来自标签。</p>
+    <p>主编信箱：suying@bixiange.example。书单纠错与作品推荐都欢迎致信。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 卡片筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('bookGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat || '';
+      var kw = (card.dataset.keywords || '') + ' ' + card.textContent;
+      var catOk = (currentFilter === 'all') || cat.indexOf(currentFilter) > -1;
+      var qOk = (!currentQuery) || kw.toLowerCase().indexOf(currentQuery.toLowerCase()) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    filterNote.textContent = '当前显示 ' + visible + ' 部精品小说';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+  });
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    if(!currentQuery){ toast('请输入书名、作者或题材关键词'); }
+    else { toast('已按关键词筛选笔仙阁书单'); }
+    document.getElementById('books').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : Math.max(n - 1, 0);
+      toast(liked ? '已为这部精品小说点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入我的笔仙阁书架' : '已从书架移除');
+    });
+  });
+
+  /* 评论 */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var commentHint = document.getElementById('commentHint');
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(val.length < 5){
+      commentHint.textContent = '留言至少需要 5 个字。';
+      return;
+    }
+    var li = document.createElement('li');
+    var strong = document.createElement('strong');
+    strong.textContent = '读者“我”';
+    var time = document.createElement('time');
+    time.textContent = '2026-12-03';
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(val));
+    li.appendChild(time);
+    commentList.insertBefore(li, commentList.firstChild);
+    commentInput.value = '';
+    commentHint.textContent = '留言已发布，感谢分享阅读体验。';
+    toast('留言发布成功');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('本页链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('本页链接：' + url);
+    }
+  });
+
+  /* 举报弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = modal.querySelector('.modal');
+  var authorInfoHTML = modalBody.innerHTML;
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    modalTitle.textContent = '举报反馈';
+    modalBody.querySelector('.author-row').style.display = 'none';
+    var ps = modalBody.querySelectorAll('p');
+    ps[0].textContent = '如果你在笔仙阁书评区或其他页面发现不当内容、错误书单信息，可提交举报。';
+    ps[1].textContent = '编辑组会在三个工作日内核查并反馈处理结果，举报邮箱：report@bixiange.example。';
+    openModal();
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){
+    modalBody.innerHTML = authorInfoHTML;
+    modalTitle = document.getElementById('modalTitle');
+    document.getElementById('modalTitle').textContent = '笔仙阁主编信息';
+    rebindModal();
+    openModal();
+  });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    document.getElementById('modalTitle').textContent = '投稿入口';
+    var body = modal.querySelector('.modal');
+    var p = body.querySelectorAll('p');
+    if(body.querySelectorAll('.author-row').length === 0){
+      body.querySelectorAll('p')[0].textContent = '欢迎向精品小说笔仙阁投稿：请附书名、作者、题材、字数区间与一万字以上试读样本。';
+      body.querySelectorAll('p')[1].textContent = '投稿邮箱：editor@bixiange.example。编辑组将在七个工作日内完成初筛并回复。';
+    } else {
+      body.querySelectorAll('p')[0].textContent = '欢迎向精品小说笔仙阁投稿：请附书名、作者、题材、字数区间与一万字以上试读样本。';
+      body.querySelectorAll('p')[1].textContent = '投稿邮箱：editor@bixiange.example。编辑组将在七个工作日内完成初筛并回复。';
+    }
+    openModal();
+  });
+
+  function rebindModal(){
+    modalClose = document.getElementById('modalClose');
+    modalClose.addEventListener('click', closeModal);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
